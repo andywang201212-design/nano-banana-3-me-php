@@ -1,0 +1,11 @@
+{
+  "name": "andywang201212-design/nano-banana-3-me",
+  "description": "PHP helper for preparing Nano Banana 3 prompts, edit instructions, sizes and reference photo checks (https://nanobanana-3.me/)",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://nanobanana-3.me/",
+  "keywords": ["ai", "image-generator", "photo-editor", "text-to-image", "image-to-image"],
+  "authors": [{"name": "Andy Wang"}],
+  "require": {"php": ">=7.4"},
+  "autoload": {"psr-4": {"NanoBanana3Me\\": "src/"}}
+}
